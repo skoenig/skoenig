@@ -86,7 +86,7 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 📦 Latest releases I've contributed to
 
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-ebpf-instrumentation-0.16.8](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-ebpf-instrumentation-0.16.8), today) - OpenTelemetry Helm Charts
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), today) - OpenTelemetry Helm Charts
 - [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261209-2687-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261209-2687-38b604a3), 1 week ago) - health checking MySQL replicas over HTTP
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.1.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.1.0), 2 weeks ago) - Configures opinionated GKE clusters
 - [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.5](https://github.com/Elpulgo/azdo/releases/tag/v0.8.5), 1 month ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
