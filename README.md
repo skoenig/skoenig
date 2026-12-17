@@ -78,15 +78,15 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🚧 Check out what I'm currently working on
 
-- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (1 day ago)
-- [skoenig/website-monitor](https://github.com/skoenig/website-monitor) - Conceptual website monitor using Kafka and PostgreSQL for demonstration purposes. (2 days ago)
-- [skoenig/dotfiles](https://github.com/skoenig/dotfiles) - awesome dotfiles 😍 for feeling at ~ wherever you go (4 days ago)
+- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (2 days ago)
+- [skoenig/website-monitor](https://github.com/skoenig/website-monitor) - Conceptual website monitor using Kafka and PostgreSQL for demonstration purposes. (3 days ago)
+- [skoenig/dotfiles](https://github.com/skoenig/dotfiles) - awesome dotfiles 😍 for feeling at ~ wherever you go (5 days ago)
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (1 month ago)
 - [skoenig/devops-metrics](https://github.com/skoenig/devops-metrics) - log DevOps metrics from GCP Cloud Build pipelines (2 months ago)
 
 #### 📦 Latest releases I've contributed to
 
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), today) - OpenTelemetry Helm Charts
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 1 day ago) - OpenTelemetry Helm Charts
 - [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261209-2687-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261209-2687-38b604a3), 1 week ago) - health checking MySQL replicas over HTTP
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.1.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.1.0), 2 weeks ago) - Configures opinionated GKE clusters
 - [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.5](https://github.com/Elpulgo/azdo/releases/tag/v0.8.5), 1 month ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
@@ -94,8 +94,8 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🔀 My recent Pull Requests
 
-- [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (1 day ago)
-- [feat(workitems): export work items as Markdown](https://github.com/Elpulgo/azdo/pull/69) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (2 days ago)
+- [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (2 days ago)
+- [feat(workitems): export work items as Markdown](https://github.com/Elpulgo/azdo/pull/69) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (3 days ago)
 - [docs: clarify cpu_manager_policy default in node_pools](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/pull/2699) on [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) (1 month ago)
 - [[opentelemetry-collector] drop deprecated &#39;k8sattributes&#39; name support](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2429) on [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) (2 months ago)
 - [docs: clarify cpu_manager_policy default in node_pools](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/pull/2629) on [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) (4 months ago)
