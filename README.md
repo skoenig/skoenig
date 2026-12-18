@@ -86,9 +86,9 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 📦 Latest releases I've contributed to
 
+- [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261217-2695-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261217-2695-38b604a3), today) - health checking MySQL replicas over HTTP
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), today) - Configures opinionated GKE clusters
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 2 days ago) - OpenTelemetry Helm Charts
-- [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261209-2687-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261209-2687-38b604a3), 1 week ago) - health checking MySQL replicas over HTTP
 - [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.5](https://github.com/Elpulgo/azdo/releases/tag/v0.8.5), 2 months ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
 - [FlyingFathead/whisper-transcriber-telegram-bot](https://github.com/FlyingFathead/whisper-transcriber-telegram-bot) ([v0.1717.2](https://github.com/FlyingFathead/whisper-transcriber-telegram-bot/releases/tag/v0.1717.2), 10 months ago) - Python-based Telegram transcriber bot utilizing local Whisper models &amp; yt-dlp
 
