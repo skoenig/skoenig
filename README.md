@@ -78,7 +78,7 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🚧 Check out what I'm currently working on
 
-- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (1 day ago)
+- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (2 days ago)
 - [skoenig/website-monitor](https://github.com/skoenig/website-monitor) - Conceptual website monitor using Kafka and PostgreSQL for demonstration purposes. (1 week ago)
 - [skoenig/dotfiles](https://github.com/skoenig/dotfiles) - awesome dotfiles 😍 for feeling at ~ wherever you go (1 week ago)
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (1 month ago)
@@ -86,15 +86,15 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 📦 Latest releases I've contributed to
 
-- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.6](https://github.com/Elpulgo/azdo/releases/tag/v0.8.6), 1 day ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
-- [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261217-2695-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261217-2695-38b604a3), 3 days ago) - health checking MySQL replicas over HTTP
-- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), 3 days ago) - Configures opinionated GKE clusters
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 5 days ago) - OpenTelemetry Helm Charts
+- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.6](https://github.com/Elpulgo/azdo/releases/tag/v0.8.6), 2 days ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
+- [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261217-2695-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261217-2695-38b604a3), 4 days ago) - health checking MySQL replicas over HTTP
+- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), 4 days ago) - Configures opinionated GKE clusters
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 6 days ago) - OpenTelemetry Helm Charts
 - [FlyingFathead/whisper-transcriber-telegram-bot](https://github.com/FlyingFathead/whisper-transcriber-telegram-bot) ([v0.1717.2](https://github.com/FlyingFathead/whisper-transcriber-telegram-bot/releases/tag/v0.1717.2), 10 months ago) - Python-based Telegram transcriber bot utilizing local Whisper models &amp; yt-dlp
 
 #### 🔀 My recent Pull Requests
 
-- [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (6 days ago)
+- [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (1 week ago)
 - [feat(workitems): export work items as Markdown](https://github.com/Elpulgo/azdo/pull/69) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (1 week ago)
 - [docs: clarify cpu_manager_policy default in node_pools](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/pull/2699) on [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) (1 month ago)
 - [[opentelemetry-collector] drop deprecated &#39;k8sattributes&#39; name support](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2429) on [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) (2 months ago)
