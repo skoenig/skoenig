@@ -78,15 +78,15 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🚧 Check out what I'm currently working on
 
-- [skoenig/vimwiki-todo](https://github.com/skoenig/vimwiki-todo) - A Markdown-based variant of todo.txt plus some extra features (today)
-- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (5 days ago)
+- [skoenig/vimwiki-todo](https://github.com/skoenig/vimwiki-todo) - A Markdown-based variant of todo.txt plus some extra features (1 day ago)
+- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (6 days ago)
 - [skoenig/website-monitor](https://github.com/skoenig/website-monitor) - Conceptual website monitor using Kafka and PostgreSQL for demonstration purposes. (1 week ago)
-- [skoenig/dotfiles](https://github.com/skoenig/dotfiles) - awesome dotfiles 😍 for feeling at ~ wherever you go (1 week ago)
+- [skoenig/dotfiles](https://github.com/skoenig/dotfiles) - awesome dotfiles 😍 for feeling at ~ wherever you go (2 weeks ago)
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (1 month ago)
 
 #### 📦 Latest releases I've contributed to
 
-- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.6](https://github.com/Elpulgo/azdo/releases/tag/v0.8.6), 5 days ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
+- [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.6](https://github.com/Elpulgo/azdo/releases/tag/v0.8.6), 6 days ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
 - [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261217-2695-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261217-2695-38b604a3), 1 week ago) - health checking MySQL replicas over HTTP
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), 1 week ago) - Configures opinionated GKE clusters
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 1 week ago) - OpenTelemetry Helm Charts
@@ -94,7 +94,7 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🔀 My recent Pull Requests
 
-- [fix: skip protection changes when disabled on create](https://github.com/hetznercloud/terraform-provider-hcloud/pull/1620) on [hetznercloud/terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) (3 days ago)
+- [fix: skip protection changes when disabled on create](https://github.com/hetznercloud/terraform-provider-hcloud/pull/1620) on [hetznercloud/terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) (4 days ago)
 - [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (1 week ago)
 - [feat(workitems): export work items as Markdown](https://github.com/Elpulgo/azdo/pull/69) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (1 week ago)
 - [docs: clarify cpu_manager_policy default in node_pools](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/pull/2699) on [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) (1 month ago)
