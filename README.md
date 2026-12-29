@@ -78,7 +78,7 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🚧 Check out what I'm currently working on
 
-- [skoenig/vimwiki-todo](https://github.com/skoenig/vimwiki-todo) - A Markdown-based variant of todo.txt plus some extra features (3 days ago)
+- [skoenig/vimwiki-todo](https://github.com/skoenig/vimwiki-todo) - A Markdown-based variant of todo.txt plus some extra features (4 days ago)
 - [Elpulgo/azdo](https://github.com/Elpulgo/azdo) - A TUI for working with Azure DevOps/GitHub in ze terminal. (1 week ago)
 - [skoenig/website-monitor](https://github.com/skoenig/website-monitor) - Conceptual website monitor using Kafka and PostgreSQL for demonstration purposes. (2 weeks ago)
 - [skoenig/dotfiles](https://github.com/skoenig/dotfiles) - awesome dotfiles 😍 for feeling at ~ wherever you go (2 weeks ago)
@@ -94,8 +94,8 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 🔀 My recent Pull Requests
 
-- [fix: skip protection changes when disabled on create](https://github.com/hetznercloud/terraform-provider-hcloud/pull/1620) on [hetznercloud/terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) (6 days ago)
-- [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (1 week ago)
+- [fix: skip protection changes when disabled on create](https://github.com/hetznercloud/terraform-provider-hcloud/pull/1620) on [hetznercloud/terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) (1 week ago)
+- [feat(workitems): import work items from Markdown](https://github.com/Elpulgo/azdo/pull/72) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (2 weeks ago)
 - [feat(workitems): export work items as Markdown](https://github.com/Elpulgo/azdo/pull/69) on [Elpulgo/azdo](https://github.com/Elpulgo/azdo) (2 weeks ago)
 - [docs: clarify cpu_manager_policy default in node_pools](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/pull/2699) on [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) (1 month ago)
 - [[opentelemetry-collector] drop deprecated &#39;k8sattributes&#39; name support](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2429) on [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) (3 months ago)
