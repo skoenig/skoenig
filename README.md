@@ -86,10 +86,10 @@ My work sits between **platform architecture**, **Kubernetes**, **Terraform**, a
 
 #### 📦 Latest releases I've contributed to
 
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.1](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.1), today) - OpenTelemetry Helm Charts
 - [Elpulgo/azdo](https://github.com/Elpulgo/azdo) ([v0.8.6](https://github.com/Elpulgo/azdo/releases/tag/v0.8.6), 1 week ago) - A TUI for working with Azure DevOps/GitHub in ze terminal.
 - [skoenig/mysql-replica-http-healthcheck](https://github.com/skoenig/mysql-replica-http-healthcheck) ([debian-12-8.4-20261217-2695-38b604a3](https://github.com/skoenig/mysql-replica-http-healthcheck/releases/tag/debian-12-8.4-20261217-2695-38b604a3), 1 week ago) - health checking MySQL replicas over HTTP
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), 1 week ago) - Configures opinionated GKE clusters
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 2 weeks ago) - OpenTelemetry Helm Charts
 - [FlyingFathead/whisper-transcriber-telegram-bot](https://github.com/FlyingFathead/whisper-transcriber-telegram-bot) ([v0.1717.2](https://github.com/FlyingFathead/whisper-transcriber-telegram-bot/releases/tag/v0.1717.2), 10 months ago) - Python-based Telegram transcriber bot utilizing local Whisper models &amp; yt-dlp
 
 #### 🔀 My recent Pull Requests
